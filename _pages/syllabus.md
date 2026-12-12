@@ -11,7 +11,7 @@ info:
   - section: "A"
   course_title: "Computer Science Pedagogy"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CSPedagogy/"
+  course_homepage: "https://www.billmongan.com/Ursinus-CSPedagogy-Fall2023/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS471%20CS%20Pedagogy%20Fall%202023
   ical: files/CS471.ics
   course_prerequisites: "None.  Students interested in Computer Science and/or Education are encouraged to join!"
@@ -68,13 +68,13 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="chestercroff, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Think_Computer_Science_(CS).jpg"><img width="100%" alt="Think Computer Science (CS)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Think_Computer_Science_%28CS%29.jpg/512px-Think_Computer_Science_%28CS%29.jpg"></a>
+            <a title="chestercroff, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Think_Computer_Science_(CS).jpg"><img width="100%" alt="Think Computer Science (CS)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Think_Computer_Science_%28CS%29.jpg/1280px-Think_Computer_Science_%28CS%29.jpg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Giulia Forsythe, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_(9101797199).jpg"><img width="100%" alt="Universal Design for Learning from Center for Applied Special Technology (9101797199)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_%289101797199%29.jpg/512px-Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_%289101797199%29.jpg"></a>
+            <a title="Giulia Forsythe, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_(9101797199).jpg"><img width="100%" alt="Universal Design for Learning from Center for Applied Special Technology (9101797199)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_%289101797199%29.jpg/1280px-Universal_Design_for_Learning_from_Center_for_Applied_Special_Technology_%289101797199%29.jpg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Gareth Halfacree from Bradford, UK, CC BY-SA 2.0 &lt;https://creativecommons.org/licenses/by-sa/2.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Kitronik_micro_bit_Inventor%27s_Kit_(32952992662).png"><img width="100%" alt="Kitronik micro bit Inventor&#039;s Kit (32952992662)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kitronik_micro_bit_Inventor%27s_Kit_%2832952992662%29.png/512px-Kitronik_micro_bit_Inventor%27s_Kit_%2832952992662%29.png"></a>
+            <a title="Gareth Halfacree from Bradford, UK, CC BY-SA 2.0 &lt;https://creativecommons.org/licenses/by-sa/2.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Kitronik_micro_bit_Inventor%27s_Kit_(32952992662).png"><img width="100%" alt="Kitronik micro bit Inventor&#039;s Kit (32952992662)" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kitronik_micro_bit_Inventor%27s_Kit_%2832952992662%29.png/1280px-Kitronik_micro_bit_Inventor%27s_Kit_%2832952992662%29.png"></a>
         </div>
     </div>
     </div>
@@ -207,7 +207,7 @@ schedule:
         points: 10
     readings:
       - rtitle: "CSTA Standards for CS Teachers"
-        rlink: "https://www.csteachers.org/page/standards-for-cs-teachers"
+        rlink: "https://web.archive.org/web/20230610065530/https://csteachers.org/page/standards-for-cs-teachers"
       - rtitle: "Seven Big Ideas of Computer Science from the AP CS Principles Curriculum Framework"
         rlink: "https://w3.cs.jmu.edu/cs101/big-ideas.pdf"
       - rtitle: "CS Principles with code.org"
@@ -271,7 +271,7 @@ schedule:
       - rtitle: "Maslow's Hierarchy of Needs"
         rlink: "https://www.simplypsychology.org/maslow.html"
       - rtitle: "Feedback in Practice - Research for Teachers"
-        rlink: "https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf"
+        rlink: "https://web.archive.org/web/20230603081710/https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf"
   - week: "3"
     date: "1"
     title: "Lightning Talks"
@@ -347,7 +347,7 @@ schedule:
       - rtitle: "Think-pair-share in a large CS1 class: Does learning really happen?"
         rlink: "https://www.researchgate.net/publication/266656934_Think-pair-share_in_a_large_CS1_class_Does_learning_really_happen"
       - rtitle: "The Costs and Benefits of Pair Programming"
-        rlink: "https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF"
+        rlink: "https://web.archive.org/web/20241111155004/https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF"
   - week: "6"
     date: "0"
     title: "Inclusive Pedagogy: Universal Design for Learning (UDL)"
@@ -449,7 +449,7 @@ schedule:
       - rtitle: "Promoting Effective Computing Pedagogy (TeachComputing)"
         rlink: "https://teachcomputing.org/pedagogy"
       - rtitle: "Effective Computing Pedagogy Examples"
-        rlink: "https://blog.teachcomputing.org/tag/pedagogy/"
+        rlink: "https://web.archive.org/web/20240912023826/https://blog.teachcomputing.org/tag/pedagogy/"
   - week: "11"
     date: "0"
     title: "From Grades to Feedback: Formative and Summative Assessments"
