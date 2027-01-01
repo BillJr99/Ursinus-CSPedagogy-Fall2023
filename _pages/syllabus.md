@@ -188,7 +188,7 @@ schedule:
   - week: "0"
     date: "0"
     title: "Course Overview"
-    link: "../Ursinus-CSPedagogy-Overview"
+    link: "../Ursinus-CS352-Overview"
     deliverables:
       - dtitle: "Written Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
